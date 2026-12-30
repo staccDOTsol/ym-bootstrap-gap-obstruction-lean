@@ -8,4 +8,4 @@ All notable changes to this repository are recorded here with UTC timestamps.
 - Added non-vacuous inhabitation witnesses `starRing_noncomm_inhabited` (`Mat2 Int`) and `u1Alg_fock_nontrivial` (`fockU1Alg` on lattice wavefunctions for all links `l : Nat`).
 - Added technical audit `YM_DEC2026_AUDIT.md` (`82` lines, `10,214` bytes, SHA-256 `7c439f0f82eb2b936b8b3a381c657fdb8866f16f051b3cded8558f0b4e7a6254`) covering `arXiv:2612.42170v1`, `2612.30552v1`, `2612.00849v1`, `2611.39042v1`, and `2612.28122v2`.
 - Added MIT `LICENSE`, `.github/FUNDING.yml`, `README.md` with GitHub Sponsors banner, and `SHA256SUMS.txt`.
-- Link hygiene on repo copy of `YM_DEC2026_AUDIT.md`: replaced local `file://` link with relative `YMBootstrapGapObstruction.lean` (`YMBootstrapGapObstruction.lean` unchanged, byte-identical to audited copy).
+- Link hygiene on repo copy of `YM_DEC2026_AUDIT.md`: replaced local filesystem link with relative `YMBootstrapGapObstruction.lean` (`YMBootstrapGapObstruction.lean` unchanged, byte-identical to audited copy).
